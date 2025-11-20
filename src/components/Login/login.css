@@ -52,6 +52,7 @@
     background: var(--color-white);
     color: var(--color-black);
     font-size: 14px;
+    gap: 15px;
 }
 
 .login-btn {
